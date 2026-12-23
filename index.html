@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="seguro-desemprego">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Seguro-Desemprego: Valor da Parcela e Quantidade | Seguro-Desemprego Claro</title>
+  <meta name="description" content="Calcule o valor exato da parcela do seguro-desemprego pela média dos últimos 3 salários (tabela oficial CODEFAT), quantas parcelas você recebe e se tem direito.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ferramentasonline.site/seguro-desemprego/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/seguro-desemprego/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/seguro-desemprego/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/seguro-desemprego/visual.js?v=2.0.0" defer></script>
+  <script src="/seguro-desemprego/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Seguro-Desemprego Claro",
+    "url": "https://ferramentasonline.site/seguro-desemprego/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita do valor da parcela e quantidade de parcelas do seguro-desemprego CLT pela tabela oficial CODEFAT.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/seguro-desemprego/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.8-3.2 8-7.5 9.5-4.3-1.5-7.5-4.7-7.5-9.5V6L12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12.2l2.1 2.1 4-4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Seguro-Desemprego Claro</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="https://ferramentasonline.site/">Todas as ferramentas</a>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <section class="intro">
+    <h1>Seguro-Desemprego Claro</h1>
+    <p class="lead">Calcule o valor exato de cada parcela pela média dos últimos 3 salários, veja quantas parcelas tem direito e confira as regras oficiais.</p>
+  </section>
+
+  <section class="bench" aria-label="Calculadora de Seguro-Desemprego">
+    <div class="bench-mode">
+      <ct-segmented id="modo-seg" label="Modo de cálculo" value="valor">
+        <option value="valor">Valor e parcelas</option>
+        <option value="direito">Consultar se tenho direito</option>
+      </ct-segmented>
+    </div>
+
+    <div class="bench-grid">
+      <div class="form">
+        <div id="panel-valor" class="form-panel">
+          <ct-field id="s-1" type="text" inputmode="decimal" label="Antepenúltimo salário bruto (R$)" value="2800"></ct-field>
+          <div class="row2">
+            <ct-field id="s-2" type="text" inputmode="decimal" label="Penúltimo salário (R$)" value="2800"></ct-field>
+            <ct-field id="s-3" type="text" inputmode="decimal" label="Último salário (R$)" value="2800"></ct-field>
+          </div>
+          <div class="row2">
+            <ct-select id="s-vez" label="Qual solicitação é esta?" value="1">
+              <option value="1">1ª solicitação</option>
+              <option value="2">2ª solicitação</option>
+              <option value="3">3ª solicitação ou mais</option>
+            </ct-select>
+            <ct-field id="s-meses" type="number" min="0" max="60" step="1" label="Meses trabalhados" value="18"></ct-field>
+          </div>
+          <div class="quick-row" aria-label="Atalhos de meses trabalhados">
+            <button type="button" class="quick-btn" data-meses="6">6m</button>
+            <button type="button" class="quick-btn" data-meses="12">12m</button>
+            <button type="button" class="quick-btn" data-meses="18">18m</button>
+            <button type="button" class="quick-btn" data-meses="24">24m+</button>
+          </div>
+        </div>
+
+        <div id="panel-direito" class="form-panel" hidden>
+          <ct-select id="d-motivo" label="Motivo do desligamento" value="sem_justa">
+            <option value="sem_justa">Dispensa sem justa causa</option>
+            <option value="indireta">Rescisão indireta</option>
+            <option value="acordo">Acordo consensual (art. 484-A)</option>
+            <option value="pedido">Pedido de demissão / Justa causa</option>
+          </ct-select>
+          <div class="row2">
+            <ct-select id="d-vez" label="Qual solicitação é esta?" value="1">
+              <option value="1">1ª solicitação</option>
+              <option value="2">2ª solicitação</option>
+              <option value="3">3ª solicitação ou mais</option>
+            </ct-select>
+            <ct-field id="d-meses" type="number" min="0" max="60" step="1" label="Meses trabalhados" value="18"></ct-field>
+          </div>
+        </div>
+      </div>
+
+      <div class="out" aria-live="polite">
+        <div class="big-res">
+          <span id="res-label" class="k-lbl">Valor de cada parcela (4×)</span>
+          <strong id="res-valor" class="k-val">R$ 2.041,63</strong>
+          <span id="res-sub" class="k-sub">Total estimado: R$ 8.166,52 em 4 parcelas mensais</span>
+        </div>
+
+        <div class="split-cards">
+          <div class="mini-card">
+            <span id="card-1-lbl">Total a receber</span>
+            <strong id="card-1-val">R$ 8.166,52</strong>
+            <small id="card-1-sub">4 parcelas de R$ 2.041,63</small>
+          </div>
+          <div class="mini-card">
+            <span id="card-2-lbl">Média salarial (3 meses)</span>
+            <strong id="card-2-val">R$ 2.800,00</strong>
+            <small id="card-2-sub">Faixa 2 (R$ 1.711,01 + 50% do excedente)</small>
+          </div>
+        </div>
+
+        <div class="fig-wrap">
+          <svg id="fig" class="fig" role="img" aria-label="Gráfico das parcelas do seguro-desemprego e posição entre o piso e o teto"></svg>
+        </div>
+
+        <dl class="kv">
+          <div><dt id="det-1-lbl">Parcelas previstas</dt><dd id="det-1-val">4 parcelas (1ª solicitação · 18 meses)</dd></div>
+          <div><dt id="det-2-lbl">Faixa CODEFAT aplicada</dt><dd id="det-2-val">Faixa 2 (R$ 1.711,01 + 50% do excedente)</dd></div>
+          <div><dt id="det-3-lbl">Prazo para solicitar</dt><dd id="det-3-val">Do 7º ao 120º dia após a dispensa</dd></div>
+          <div><dt id="det-4-lbl">Canal oficial</dt><dd id="det-4-val">App Carteira de Trabalho Digital ou gov.br</dd></div>
+        </dl>
+
+        <p id="res-note" class="note-box"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guias" class="sec">
+    <h2>Guias práticos sobre seguro-desemprego</h2>
+    <div class="guides">
+      <a class="gcard" href="/seguro-desemprego/tabela-do-seguro-desemprego-valor-minimo-e-teto/">
+        <h3>Tabela do seguro-desemprego: faixas, piso e teto</h3>
+        <p>Veja as 3 faixas oficiais CODEFAT, o piso de R$ 1.518,00, o teto de R$ 2.424,11 e exemplos prontos.</p>
+      </a>
+      <a class="gcard" href="/seguro-desemprego/quantas-parcelas-de-seguro-desemprego-tenho-direito/">
+        <h3>Quantas parcelas de seguro-desemprego tenho direito?</h3>
+        <p>Tabela completa de 3, 4 ou 5 parcelas conforme 1ª, 2ª ou 3ª solicitação e meses trabalhados.</p>
+      </a>
+      <a class="gcard" href="/seguro-desemprego/quem-tem-direito-ao-seguro-desemprego-e-como-pedir/">
+        <h3>Quem tem direito e como pedir pela CTPS Digital</h3>
+        <p>Requisitos oficiais, situações que bloqueiam o benefício (MEI/CNPJ) e passo a passo no aplicativo.</p>
+      </a>
+      <a class="gcard" href="/seguro-desemprego/prazo-para-dar-entrada-no-seguro-desemprego/">
+        <h3>Prazo para dar entrada e calendário de pagamento</h3>
+        <p>Entenda a janela de 7 a 120 dias após a dispensa e em quantos dias cai a primeira parcela.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <p><strong>Seguro-Desemprego Claro</strong> — cálculo 100% no seu navegador, sem cadastro e sem enviar dados. Valores estimativos pela tabela CODEFAT; confirme o deferimento na Carteira de Trabalho Digital.</p>
+  <p class="links">
+    <a href="https://ferramentasonline.site/">Hub Kit Claro</a>
+    <a href="https://ferramentasonline.site/rescisao/">Rescisão Clara</a>
+    <a href="https://ferramentasonline.site/fgts/">FGTS Claro</a>
+    <a href="https://ferramentasonline.site/decimo-terceiro/">Décimo Terceiro Claro</a>
+    <a href="https://ferramentasonline.site/inss/">INSS Claro</a>
+    <a href="https://ferramentasonline.site/salario/">Salário Claro</a>
+  </p>
+</div></footer>
+</body>
+</html>

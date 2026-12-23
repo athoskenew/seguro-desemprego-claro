@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ferramentasonline.site/seguro-desemprego/sitemap.xml
