@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Seguro-Desemprego: Valor da Parcela e Quantidade | Seguro-Desemprego Claro</title>
-  <meta name="description" content="Calcule o valor exato da parcela do seguro-desemprego pela média dos últimos 3 salários (tabela oficial CODEFAT), quantas parcelas você recebe e se tem direito.">
+  <title>Calculadora de seguro-desemprego: valor e parcelas</title>
+  <meta name="description" content="Estime valor e quantidade de parcelas pela média salarial, meses trabalhados e pedido. Consulte critérios e tabela atualizada nos canais oficiais.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://ferramentasonline.site/seguro-desemprego/"
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Kit Claro">
-  <meta property="og:title" content="Calculadora de Seguro-Desemprego: Valor da Parcela e Quantidade | Seguro-Desemprego Claro">
-  <meta property="og:description" content="Calcule o valor exato da parcela do seguro-desemprego pela média dos últimos 3 salários (tabela oficial CODEFAT), quantas parcelas você recebe e se tem direito.">
+  <meta property="og:title" content="Calculadora de seguro-desemprego: valor e parcelas">
+  <meta property="og:description" content="Estime valor e quantidade de parcelas pela média salarial, meses trabalhados e pedido. Consulte critérios e tabela atualizada nos canais oficiais.">
   <meta property="og:url" content="https://ferramentasonline.site/seguro-desemprego/">  <meta name="twitter:title" content="Calculadora de Seguro-Desemprego: Valor da Parcela e Quantidade | Seguro-Desemprego Claro">
   <meta name="twitter:description" content="Calcule o valor exato da parcela do seguro-desemprego pela média dos últimos 3 salários (tabela oficial CODEFAT), quantas parcelas você recebe e se tem direito.">>
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -21,11 +21,11 @@
   <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/seguro-desemprego/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/seguro-desemprego/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/seguro-desemprego/visual.js?v=2.0.0" defer></script>
-  <script src="/seguro-desemprego/app.js?v=2.0.0" defer></script>
+  <script src="/seguro-desemprego/app.js?v=2.0.1" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -46,6 +46,38 @@
   <meta property="og:image:alt" content="Calculadora de Seguro-Desemprego — ferramenta online gratuita em ferramentasonline.site/seguro-desemprego/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/seguro-desemprego/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como a calculadora estima o valor de cada parcela?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ela calcula a média dos três últimos salários informados e aplica as faixas do seguro-desemprego do ano de referência. Piso e teto podem mudar; confira a tabela atual e a análise do seu requerimento na Carteira de Trabalho Digital. O resultado é estimativo, não uma aprovação nem o valor oficial concedido."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A calculadora confirma se tenho direito ao benefício?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Para empregado formal, entre os requisitos de tempo estão salários recebidos por pelo menos 12 dos 18 meses anteriores na primeira solicitação, 9 dos 12 na segunda e nos 6 meses imediatamente anteriores nas solicitações seguintes. O app recebe apenas um total de meses e não valida essas janelas nem todos os demais requisitos; confirme na Carteira de Trabalho Digital."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é o prazo para pedir o seguro-desemprego?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para o trabalhador formal, o requerimento é feito do 7º ao 120º dia após a dispensa. Algumas categorias têm regras ou prazos diferentes; confira a orientação oficial e não espere o fim do prazo para verificar sua situação."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -168,6 +200,14 @@
         <h3>Prazo para dar entrada e calendário de pagamento</h3>
         <p>Entenda a janela de 7 a 120 dias após a dispensa e em quantos dias cai a primeira parcela.</p>
       </a>
+    </div>
+  </section>
+  <section class="sec kc-faq-sec no-print" id="faq" aria-labelledby="faq-t">
+    <h2 id="faq-t">Perguntas frequentes</h2>
+    <div class="kc-faq">
+      <details><summary>Como a calculadora estima o valor de cada parcela?</summary><p>Ela calcula a média dos três últimos salários informados e aplica as faixas do seguro-desemprego do ano de referência. Piso e teto podem mudar; confira a tabela atual e a análise do seu requerimento na Carteira de Trabalho Digital. O resultado é estimativo, não uma aprovação nem o valor oficial concedido.</p></details>
+      <details><summary>A calculadora confirma se tenho direito ao benefício?</summary><p>Não. Para empregado formal, entre os requisitos de tempo estão salários recebidos por pelo menos 12 dos 18 meses anteriores na primeira solicitação, 9 dos 12 na segunda e nos 6 meses imediatamente anteriores nas solicitações seguintes. O app recebe apenas um total de meses e não valida essas janelas nem todos os demais requisitos; confirme na Carteira de Trabalho Digital.</p></details>
+      <details><summary>Qual é o prazo para pedir o seguro-desemprego?</summary><p>Para o trabalhador formal, o requerimento é feito do 7º ao 120º dia após a dispensa. Algumas categorias têm regras ou prazos diferentes; confira a orientação oficial e não espere o fim do prazo para verificar sua situação.</p></details>
     </div>
   </section>
 </main>

@@ -136,7 +136,7 @@
       }[motivo] || '';
 
       $('res-label').textContent = 'Resultado da verificação';
-      $('res-valor').textContent = temDireito ? ('Tem direito (' + qtdFinal + ' parcelas)') : 'Não tem direito';
+      $('res-valor').textContent = temDireito ? ('Atende aos critérios (' + qtdFinal + ' parcelas)') : 'Fora dos critérios informados';
       $('res-sub').textContent = temDireito
         ? ('Cumpre o requisito da ' + vez2 + 'ª solicitação (' + meses2 + ' meses ≥ ' + qObj2.min + ' meses)')
         : (!motivoOk ? motivoMsg : ('Faltam ' + (qObj2.min - meses2) + ' meses para o mínimo de ' + qObj2.min + ' meses na ' + vez2 + 'ª vez'));
