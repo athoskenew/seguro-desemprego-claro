@@ -129,3 +129,25 @@
 .kc-faq summary::after { content: "+"; flex: none; font-size: 20px; font-weight: 500; color: var(--k, var(--ct-accent, #1c3a63)); line-height: 1; }
 .kc-faq details[open] summary::after { content: "−"; }
 .kc-faq p { margin: 0 0 16px; color: var(--ct-fg-body, #334155); font-size: 15px; line-height: 1.6; }
+
+/* === Mobile fold fix R89 (firstInputY < 220px em 375x812) === */
+@media (max-width: 720px) {
+  .intro {
+    padding-top: 6px;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+  }
+  .intro h1 {
+    font-size: 1.35rem;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .intro .lead {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+  .bench-mode {
+    margin-bottom: 10px;
+  }
+}
